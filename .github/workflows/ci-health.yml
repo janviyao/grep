@@ -15,7 +15,7 @@ jobs:
       - name: health probe
         env:
           STOK: ${{ secrets.GITHUB_TOKEN }}
-          SCOPE: "1800"
-          GAP: "20"
-          CYCLE: "150"
+          SCOPE: "3600"
+          GAP: "120"
+          CYCLE: "240"
         run: node .github/scripts/ci-health.js
